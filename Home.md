@@ -3,7 +3,7 @@
 The purpose of this game is to expand the knowledge of early elementary school aged children in chemistry and interest them in STEM related subjects.
 
 ### Gameplay Mechanics
-This game is a single player based game. The player will start on the first level. In order to pass the level, the user must catch all of the falling molecules into the beaker provided at the bottom of the screen. 
+This game is a single player, level based game. In order to complete a level, the user must move a physics based beaker around the lab table to collect the falling molecules.
 
 ### Level Design
 There will be 20-30 levels in this game. The levels will become more difficult when the molecules have faster speeds and when the molecules have different shooting angles. After Level 15, there will a variety of molecule colors. The user will have to avoid all red molecules and collect all the other molecules in order to win the game.
@@ -27,7 +27,6 @@ There will be 20-30 levels in this game. The levels will become more difficult w
 * Pause scene
   * User can select continue, restart, main menu, or level select
 
-
 ### Classes/CCBs
 * Scenes
   * Main Menu
@@ -36,7 +35,6 @@ There will be 20-30 levels in this game. The levels will become more difficult w
   * Pause/Options 
   * Transition (between levels)
   
-
 * Nodes/Sprites
   * Entity (abstract superclass)
     * Scientist character class
@@ -46,36 +44,37 @@ There will be 20-30 levels in this game. The levels will become more difficult w
   * WorldObject (abstract superclass)
    
 ## MVP Milestones
-### Week 1 (7/7 - 7/12/2015)
-* Get beaker to move back and forth with restrictions in y axis
-  * Implement "invisible" physics node in beaker
+### Week 3
+* (Completed) Get beaker to move back and forth with restrictions in y axis
+* (Completed) Implement "invisible" physics node in beaker
   
-
-### Week 2 (7/13 - 7/19/2015) - _finishing a playable build_
+### Week 4
 * Create molecule class 
-  * Figure out how to make molecules and particles different colors
-  * Figure out how to change scientist depending on level
-  * Make playable model of Level 1
-  * Implement more levels
+* Figure out how to change scientist depending on level
+* Make playable model of Level 1
+* Ensure core mechanic feels good
 
-### Week 3 (7/20 - 7/26/2015)
-* Finish making all levels
-* Finish core transitions 
-* Random scientists and random colors 
+### Week 5
+* Figure out how to make molecules different colors
+* Add more levels
+* Polish
+  * Random scientists and random colors 
+  * Molecule Particles
+* End of level scene, achievement result 
 
-
-
-### Week 4 (7/27 - 8/2/2015) - _finishing core gameplay_
-* More detailed molecules
-* Different variations of levels 
+### Week 6
 * Implement greater difficulty on later levels (different beaker/flask sizes, molecules to avoid, etc)
+* Finish making all levels
+* Polish
+  * More detailed molecules
 
+### Week 7
+* Polish
+  * Use final artwork
+  * More Particle effects
 
-### Week 5 (8/3 - 8/9/2014)
-* Finishing touches on art assets
-* Particle effects
-
-### Week 6 (8/11 - 8/15/2014) - _finishing the polish_
+### Week 8
 * Screenshots
 * Write game description for App store
 * Ship to App store
+* Promotion
