@@ -57,10 +57,10 @@ There will be 20-30 levels in this game. The levels will become more difficult w
 ### Week 5
 * Figure out how to make molecules different colors
 * Add more levels
+* End of level scene, achievement result 
 * Polish
   * Random scientists and random colors 
   * Molecule Particles
-* End of level scene, achievement result 
 
 ### Week 6
 * Implement greater difficulty on later levels (different beaker/flask sizes, molecules to avoid, etc)
