@@ -49,22 +49,31 @@ There will be 20-30 levels in this game. The levels will become more difficult w
 ### Week 1 (7/7 - 7/12/2015)
 * Get beaker to move back and forth with restrictions in y axis
   * Implement "invisible" physics node in beaker
-  * Create molecule class 
-  * Figure out how to make molecules and particles different colors
-  * Figure out how to change scientist depending on level
-
+  
 
 ### Week 2 (7/13 - 7/19/2015) - _finishing a playable build_
-*
+* Create molecule class 
+  * Figure out how to make molecules and particles different colors
+  * Figure out how to change scientist depending on level
+  * Make playable model of Level 1
+  * Implement more levels
 
 ### Week 3 (7/20 - 7/26/2015)
-* 
+* Finish making all levels
+* Finish core transitions 
+* Random scientists and random colors 
+
+
+
 ### Week 4 (7/27 - 8/2/2015) - _finishing core gameplay_
-* 
+* More detailed molecules
+* Different variations of levels 
+* Implement greater difficulty on later levels (different beaker/flask sizes, molecules to avoid, etc)
+
 
 ### Week 5 (8/3 - 8/9/2014)
-
-
+* Finishing touches on art assets
+* Particle effects
 
 ### Week 6 (8/11 - 8/15/2014) - _finishing the polish_
 * Screenshots
